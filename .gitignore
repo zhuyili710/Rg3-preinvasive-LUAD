@@ -1,0 +1,12 @@
+# large raw / intermediate data — download from GEO instead
+*.tar
+*.gz
+*.h5ad
+*.npz
+*.rds
+sn/extracted/
+kegg_cache/
+.Rhistory
+.RData
+.DS_Store
+__pycache__/

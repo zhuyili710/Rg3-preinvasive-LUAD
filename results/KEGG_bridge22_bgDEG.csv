@@ -1,0 +1,364 @@
+pathway_id,pathway,n_hit,n_pathway,p,fdr
+04750,Inflammatory mediator regulation of TRP channels - Homo sapiens (human),4,87,9.83444084322851e-05,0.03569902026091949
+04270,Vascular smooth muscle contraction - Homo sapiens (human),4,116,0.0002995571549510349,0.054369623623612834
+05235,PD-L1 expression and PD-1 checkpoint pathway in cancer - Homo sapiens (human),3,85,0.0017662453238480777,0.2137156841856174
+05144,Malaria - Homo sapiens (human),2,46,0.00763171945154971,0.4792582156871326
+05134,Legionellosis - Homo sapiens (human),2,55,0.010780128786419842,0.4792582156871326
+05207,Chemical carcinogenesis - receptor activation - Homo sapiens (human),3,167,0.011707769217388838,0.4792582156871326
+05321,Inflammatory bowel disease - Homo sapiens (human),2,58,0.011937421174629684,0.4792582156871326
+05152,Tuberculosis - Homo sapiens (human),3,169,0.012091148957141237,0.4792582156871326
+04151,PI3K-Akt signaling pathway - Homo sapiens (human),4,327,0.01313985936716688,0.4792582156871326
+05205,Proteoglycans in cancer - Homo sapiens (human),3,191,0.016791701485770156,0.4792582156871326
+05140,Leishmaniasis - Homo sapiens (human),2,70,0.017081420469332077,0.4792582156871326
+05417,Lipid and atherosclerosis - Homo sapiens (human),3,204,0.019992404024092816,0.4792582156871326
+05131,Shigellosis - Homo sapiens (human),3,205,0.020251780204581585,0.4792582156871326
+05323,Rheumatoid arthritis - Homo sapiens (human),2,83,0.0235342832402916,0.4792582156871326
+04658,Th1 and Th2 cell differentiation - Homo sapiens (human),2,88,0.026245718550686078,0.4792582156871326
+04914,Progesterone-mediated oocyte maturation - Homo sapiens (human),2,89,0.026802729107655906,0.4792582156871326
+05132,Salmonella infection - Homo sapiens (human),3,234,0.02859766455446109,0.4792582156871326
+04726,Serotonergic synapse - Homo sapiens (human),2,94,0.029659757288427915,0.4792582156871326
+05146,Amoebiasis - Homo sapiens (human),2,94,0.029659757288427915,0.4792582156871326
+04064,NF-kappa B signaling pathway - Homo sapiens (human),2,95,0.030245351472605573,0.4792582156871326
+05142,Chagas disease - Homo sapiens (human),2,96,0.03083560687129715,0.4792582156871326
+04620,Toll-like receptor signaling pathway - Homo sapiens (human),2,98,0.03202998526291588,0.4792582156871326
+04931,Insulin resistance - Homo sapiens (human),2,99,0.03263405051792609,0.4792582156871326
+04659,Th17 cell differentiation - Homo sapiens (human),2,101,0.03385578965786708,0.4792582156871326
+04080,Neuroactive ligand-receptor interaction - Homo sapiens (human),3,251,0.03423180950294978,0.4792582156871326
+04613,Neutrophil extracellular trap formation - Homo sapiens (human),2,104,0.0357219928824338,0.4792582156871326
+05145,Toxoplasmosis - Homo sapiens (human),2,104,0.0357219928824338,0.4792582156871326
+00360,Phenylalanine metabolism - Homo sapiens (human),1,13,0.03696757586567414,0.4792582156871326
+00910,Nitrogen metabolism - Homo sapiens (human),1,15,0.042538058881681745,0.5169232288340919
+04517,IgSF CAM signaling - Homo sapiens (human),3,274,0.042720928002817515,0.5169232288340919
+04915,Estrogen signaling pathway - Homo sapiens (human),2,118,0.04494293851403728,0.5262673122772753
+04217,Necroptosis - Homo sapiens (human),2,126,0.05057074585857935,0.5497679384385171
+05162,Measles - Homo sapiens (human),2,128,0.052016343222733775,0.5497679384385171
+00592,alpha-Linolenic acid metabolism - Homo sapiens (human),1,19,0.05358709904469981,0.5497679384385171
+00340,Histidine metabolism - Homo sapiens (human),1,20,0.05633032484457025,0.5497679384385171
+05418,Fluid shear stress and atherosclerosis - Homo sapiens (human),2,134,0.056442601351597885,0.5497679384385171
+05224,Breast cancer - Homo sapiens (human),2,135,0.057193093456192126,0.5497679384385171
+00591,Linoleic acid metabolism - Homo sapiens (human),1,21,0.05906597685703077,0.5497679384385171
+04964,Proximal tubule bicarbonate reclamation - Homo sapiens (human),1,21,0.05906597685703077,0.5497679384385171
+05161,Hepatitis B - Homo sapiens (human),2,152,0.070480179743122,0.6358573795252487
+04975,Fat digestion and absorption - Homo sapiens (human),1,26,0.07263132375278651,0.6358573795252487
+05206,MicroRNAs in cancer - Homo sapiens (human),2,156,0.07374434312964025,0.6358573795252487
+00350,Tyrosine metabolism - Homo sapiens (human),1,27,0.07532194853880357,0.6358573795252487
+04621,NOD-like receptor signaling pathway - Homo sapiens (human),2,164,0.0804194102337285,0.6508260105319945
+00020,Citrate cycle (TCA cycle) - Homo sapiens (human),1,29,0.08068091039652825,0.6508260105319945
+01210,2-Oxocarboxylic acid metabolism - Homo sapiens (human),1,30,0.08334928646863231,0.6577345866981201
+05143,African trypanosomiasis - Homo sapiens (human),1,34,0.09394921112283354,0.7256077369699696
+00380,Tryptophan metabolism - Homo sapiens (human),1,36,0.09920529579726667,0.7349290280491388
+00565,Ether lipid metabolism - Homo sapiens (human),1,36,0.09920529579726667,0.7349290280491388
+00260,"Glycine, serine and threonine metabolism - Homo sapiens (human)",1,37,0.10182243591739082,0.7392308847602574
+04015,Rap1 signaling pathway - Homo sapiens (human),2,195,0.10794494505955798,0.7576791854228968
+05030,Cocaine addiction - Homo sapiens (human),1,40,0.10963047636383956,0.7576791854228968
+05170,Human immunodeficiency virus 1 infection - Homo sapiens (human),2,200,0.1126043556197497,0.7576791854228968
+00330,Arginine and proline metabolism - Homo sapiens (human),1,42,0.11479987657922679,0.7576791854228968
+04930,Type II diabetes mellitus - Homo sapiens (human),1,42,0.11479987657922679,0.7576791854228968
+04014,Ras signaling pathway - Homo sapiens (human),2,210,0.12208390735669844,0.7835903029011174
+05171,Coronavirus disease - Homo sapiens (human),2,211,0.12304310541422504,0.7835903029011174
+04961,Endocrine and other factor-regulated calcium reabsorption - Homo sapiens (human),1,47,0.12759861669690706,0.7970615043910009
+00590,Arachidonic acid metabolism - Homo sapiens (human),1,48,0.13013712702659597,0.7970615043910009
+00240,Pyrimidine metabolism - Homo sapiens (human),1,50,0.13519305886649133,0.7970615043910009
+04156,Integrated stress response (ISR) signaling pathway - Homo sapiens (human),1,50,0.13519305886649133,0.7970615043910009
+00982,Drug metabolism - cytochrome P450 - Homo sapiens (human),1,52,0.14022099556968914,0.7970615043910009
+04978,Mineral absorption - Homo sapiens (human),1,52,0.14022099556968914,0.7970615043910009
+04145,Phagocytosis - Homo sapiens (human),2,230,0.1416223317603359,0.7970615043910009
+00480,Glutathione metabolism - Homo sapiens (human),1,53,0.14272451180555112,0.7970615043910009
+04370,VEGF signaling pathway - Homo sapiens (human),1,56,0.15019347203848693,0.8260640962116781
+04330,Notch signaling pathway - Homo sapiens (human),1,59,0.15760043238020993,0.853865029164421
+05031,Amphetamine addiction - Homo sapiens (human),1,60,0.16005572605404972,0.8544151258473537
+01100,Metabolic pathways - Homo sapiens (human),6,1312,0.16410608479396577,0.863340706959559
+04920,Adipocytokine signaling pathway - Homo sapiens (human),1,63,0.16738078011267238,0.8679889025842867
+04612,Antigen processing and presentation - Homo sapiens (human),1,65,0.17223030625914845,0.86832779405654
+05230,Central carbon metabolism in cancer - Homo sapiens (human),1,65,0.17223030625914845,0.86832779405654
+01230,Biosynthesis of amino acids - Homo sapiens (human),1,68,0.17945418711353098,0.8802955394893478
+05120,Epithelial cell signaling in Helicobacter pylori infection - Homo sapiens (human),1,68,0.17945418711353098,0.8802955394893478
+05133,Pertussis - Homo sapiens (human),1,72,0.18899267563088035,0.9109817758312305
+01232,Nucleotide metabolism - Homo sapiens (human),1,73,0.19136074484830964,0.9109817758312305
+04146,Peroxisome - Homo sapiens (human),1,74,0.19372222786293702,0.9109817758312305
+04972,Pancreatic secretion - Homo sapiens (human),1,75,0.19607714207919272,0.9109817758312305
+00562,Inositol phosphate metabolism - Homo sapiens (human),1,76,0.19842550485792923,0.9109817758312305
+01521,EGFR tyrosine kinase inhibitor resistance - Homo sapiens (human),1,77,0.20076733351652462,0.9109817758312305
+00564,Glycerophospholipid metabolism - Homo sapiens (human),1,84,0.21697862434022905,0.9589707683819966
+04657,IL-17 signaling pathway - Homo sapiens (human),1,84,0.21697862434022905,0.9589707683819966
+04925,Aldosterone synthesis and secretion - Homo sapiens (human),1,85,0.21926879828018103,0.9589707683819966
+04666,Fc gamma R-mediated phagosome formation - Homo sapiens (human),1,88,0.22610110639146042,0.9752565579575979
+04061,Viral protein interaction with cytokine and cytokine receptor - Homo sapiens (human),1,89,0.22836586067877637,0.9752565579575979
+04070,Phosphatidylinositol signaling system - Homo sapiens (human),1,92,0.2351223129528588,0.9924348790917179
+01522,Endocrine resistance - Homo sapiens (human),1,94,0.23959527231611788,0.9996906189741471
+04933,AGE-RAGE signaling pathway in diabetic complications - Homo sapiens (human),1,98,0.24846656613307225,1.0
+05034,Alcoholism - Homo sapiens (human),1,99,0.25066893874139007,1.0
+04066,HIF-1 signaling pathway - Homo sapiens (human),1,100,0.25286516376392054,1.0
+05215,Prostate cancer - Homo sapiens (human),1,100,0.25286516376392054,1.0
+04928,"Parathyroid hormone synthesis, secretion and action - Homo sapiens (human)",1,103,0.2594171161552025,1.0
+01200,Carbon metabolism - Homo sapiens (human),1,106,0.2659143247767904,1.0
+04660,T cell receptor signaling pathway - Homo sapiens (human),1,114,0.28297587384464584,1.0
+04114,Oocyte meiosis - Homo sapiens (human),1,115,0.28508181883055667,1.0
+04919,Thyroid hormone signaling pathway - Homo sapiens (human),1,115,0.28508181883055667,1.0
+04071,Sphingolipid signaling pathway - Homo sapiens (human),1,117,0.28927604972509624,1.0
+04723,Retrograde endocannabinoid signaling - Homo sapiens (human),1,121,0.29759431231568295,1.0
+04728,Dopaminergic synapse - Homo sapiens (human),1,121,0.29759431231568295,1.0
+04371,Apelin signaling pathway - Homo sapiens (human),1,126,0.3078617952705211,1.0
+04936,Alcoholic liver disease - Homo sapiens (human),1,129,0.313953504708596,1.0
+05135,Yersinia infection - Homo sapiens (human),1,129,0.313953504708596,1.0
+04072,Phospholipase D signaling pathway - Homo sapiens (human),1,134,0.3239930366394459,1.0
+04022,cGMP-PKG signaling pathway - Homo sapiens (human),1,149,0.3532789205381899,1.0
+04518,Integrin signaling - Homo sapiens (human),1,149,0.3532789205381899,1.0
+04530,Tight junction - Homo sapiens (human),1,149,0.3532789205381899,1.0
+05164,Influenza A - Homo sapiens (human),1,152,0.3589892488076839,1.0
+04140,Autophagy - animal - Homo sapiens (human),1,153,0.36088199708876356,1.0
+04141,Protein processing in endoplasmic reticulum - Homo sapiens (human),1,158,0.37026617090425296,1.0
+05168,Herpes simplex virus 1 infection - Homo sapiens (human),1,164,0.38135399320171015,1.0
+04081,Hormone signaling - Homo sapiens (human),1,165,0.3831837912499868,1.0
+04062,Chemokine signaling pathway - Homo sapiens (human),1,179,0.4082659109242387,1.0
+05130,Pathogenic Escherichia coli infection - Homo sapiens (human),1,183,0.41525187301157873,1.0
+04714,Thermogenesis - Homo sapiens (human),1,187,0.42215924261410154,1.0
+05200,Pathways in cancer - Homo sapiens (human),2,498,0.42728772160810546,1.0
+04510,Focal adhesion - Homo sapiens (human),1,191,0.428988860166589,1.0
+05169,Epstein-Barr virus infection - Homo sapiens (human),1,192,0.43068421347303626,1.0
+04020,Calcium signaling pathway - Homo sapiens (human),1,216,0.4699635478591087,1.0
+05012,Parkinson disease - Homo sapiens (human),1,222,0.47937223715654276,1.0
+04144,Endocytosis - Homo sapiens (human),1,231,0.49318758124675305,1.0
+05020,Prion disease - Homo sapiens (human),1,231,0.49318758124675305,1.0
+04060,Cytokine-cytokine receptor interaction - Homo sapiens (human),1,252,0.5240783889644106,1.0
+04010,MAPK signaling pathway - Homo sapiens (human),1,274,0.5545129903413789,1.0
+04900,Neuroendocrine signaling pathway of hypothalamus-pituitary axis - Homo sapiens (human),1,282,0.5651133171843726,1.0
+05165,Human papillomavirus infection - Homo sapiens (human),1,310,0.6003543507623333,1.0
+05010,Alzheimer disease - Homo sapiens (human),1,326,0.6192529238335795,1.0
+04519,Cadherin signaling - Homo sapiens (human),1,336,0.6306289797769996,1.0
+05022,Pathways of neurodegeneration - multiple diseases - Homo sapiens (human),1,406,0.7016611433756718,1.0
+00010,Glycolysis / Gluconeogenesis - Homo sapiens (human),0,59,1.0,1.0
+00030,Pentose phosphate pathway - Homo sapiens (human),0,29,1.0,1.0
+00040,Pentose and glucuronate interconversions - Homo sapiens (human),0,24,1.0,1.0
+00051,Fructose and mannose metabolism - Homo sapiens (human),0,30,1.0,1.0
+00052,Galactose metabolism - Homo sapiens (human),0,24,1.0,1.0
+00053,Ascorbate and aldarate metabolism - Homo sapiens (human),0,20,1.0,1.0
+00061,Fatty acid biosynthesis - Homo sapiens (human),0,14,1.0,1.0
+00062,Fatty acid elongation - Homo sapiens (human),0,23,1.0,1.0
+00071,Fatty acid degradation - Homo sapiens (human),0,39,1.0,1.0
+00100,Steroid biosynthesis - Homo sapiens (human),0,19,1.0,1.0
+00120,Primary bile acid biosynthesis - Homo sapiens (human),0,14,1.0,1.0
+00130,Ubiquinone and other terpenoid-quinone biosynthesis - Homo sapiens (human),0,11,1.0,1.0
+00140,Steroid hormone biosynthesis - Homo sapiens (human),0,44,1.0,1.0
+00190,Oxidative phosphorylation - Homo sapiens (human),0,99,1.0,1.0
+00220,Arginine biosynthesis - Homo sapiens (human),0,18,1.0,1.0
+00230,Purine metabolism - Homo sapiens (human),0,107,1.0,1.0
+00250,"Alanine, aspartate and glutamate metabolism - Homo sapiens (human)",0,31,1.0,1.0
+00270,Cysteine and methionine metabolism - Homo sapiens (human),0,44,1.0,1.0
+00280,"Valine, leucine and isoleucine degradation - Homo sapiens (human)",0,47,1.0,1.0
+00310,Lysine degradation - Homo sapiens (human),0,45,1.0,1.0
+00410,beta-Alanine metabolism - Homo sapiens (human),0,29,1.0,1.0
+00430,Taurine and hypotaurine metabolism - Homo sapiens (human),0,14,1.0,1.0
+00440,Phosphonate and phosphinate metabolism - Homo sapiens (human),0,5,1.0,1.0
+00450,Selenocompound metabolism - Homo sapiens (human),0,14,1.0,1.0
+00500,Starch and sucrose metabolism - Homo sapiens (human),0,27,1.0,1.0
+00510,N-Glycan biosynthesis - Homo sapiens (human),0,52,1.0,1.0
+00511,Other glycan degradation - Homo sapiens (human),0,15,1.0,1.0
+00512,Mucin type O-glycan biosynthesis - Homo sapiens (human),0,28,1.0,1.0
+00513,Various types of N-glycan biosynthesis - Homo sapiens (human),0,39,1.0,1.0
+00514,Other types of O-glycan biosynthesis - Homo sapiens (human),0,36,1.0,1.0
+00515,Mannose type O-glycan biosynthesis - Homo sapiens (human),0,15,1.0,1.0
+00520,Amino sugar and nucleotide sugar metabolism - Homo sapiens (human),0,36,1.0,1.0
+00531,Glycosaminoglycan degradation - Homo sapiens (human),0,17,1.0,1.0
+00532,Glycosaminoglycan biosynthesis - chondroitin sulfate / dermatan sulfate - Homo sapiens (human),0,19,1.0,1.0
+00533,Glycosaminoglycan biosynthesis - keratan sulfate - Homo sapiens (human),0,12,1.0,1.0
+00534,Glycosaminoglycan biosynthesis - heparan sulfate / heparin - Homo sapiens (human),0,22,1.0,1.0
+00541,Biosynthesis of various nucleotide sugars - Homo sapiens (human),0,18,1.0,1.0
+00561,Glycerolipid metabolism - Homo sapiens (human),0,50,1.0,1.0
+00563,Glycosylphosphatidylinositol (GPI)-anchor biosynthesis - Homo sapiens (human),0,28,1.0,1.0
+00600,Sphingolipid metabolism - Homo sapiens (human),0,47,1.0,1.0
+00601,Glycosphingolipid biosynthesis - lacto and neolacto series - Homo sapiens (human),0,24,1.0,1.0
+00603,Glycosphingolipid biosynthesis - globo and isoglobo series - Homo sapiens (human),0,15,1.0,1.0
+00604,Glycosphingolipid biosynthesis - ganglio series - Homo sapiens (human),0,14,1.0,1.0
+00620,Pyruvate metabolism - Homo sapiens (human),0,43,1.0,1.0
+00630,Glyoxylate and dicarboxylate metabolism - Homo sapiens (human),0,27,1.0,1.0
+00640,Propanoate metabolism - Homo sapiens (human),0,29,1.0,1.0
+00650,Butanoate metabolism - Homo sapiens (human),0,20,1.0,1.0
+00670,One carbon pool by folate - Homo sapiens (human),0,34,1.0,1.0
+00730,Thiamine metabolism - Homo sapiens (human),0,13,1.0,1.0
+00740,Riboflavin metabolism - Homo sapiens (human),0,8,1.0,1.0
+00750,Vitamin B6 metabolism - Homo sapiens (human),0,6,1.0,1.0
+00760,Nicotinate and nicotinamide metabolism - Homo sapiens (human),0,31,1.0,1.0
+00770,Pantothenate and CoA biosynthesis - Homo sapiens (human),0,20,1.0,1.0
+00785,Lipoic acid metabolism - Homo sapiens (human),0,18,1.0,1.0
+00790,Folate biosynthesis - Homo sapiens (human),0,21,1.0,1.0
+00830,Retinol metabolism - Homo sapiens (human),0,48,1.0,1.0
+00860,Porphyrin metabolism - Homo sapiens (human),0,34,1.0,1.0
+00900,Terpenoid backbone biosynthesis - Homo sapiens (human),0,23,1.0,1.0
+00920,Sulfur metabolism - Homo sapiens (human),0,8,1.0,1.0
+00970,Aminoacyl-tRNA biosynthesis - Homo sapiens (human),0,23,1.0,1.0
+00980,Metabolism of xenobiotics by cytochrome P450 - Homo sapiens (human),0,56,1.0,1.0
+00983,Drug metabolism - other enzymes - Homo sapiens (human),0,65,1.0,1.0
+01040,Biosynthesis of unsaturated fatty acids - Homo sapiens (human),0,22,1.0,1.0
+01212,Fatty acid metabolism - Homo sapiens (human),0,49,1.0,1.0
+01240,Biosynthesis of cofactors - Homo sapiens (human),0,131,1.0,1.0
+01250,Biosynthesis of nucleotide sugars - Homo sapiens (human),0,33,1.0,1.0
+01523,Antifolate resistance - Homo sapiens (human),0,29,1.0,1.0
+01524,Platinum drug resistance - Homo sapiens (human),0,71,1.0,1.0
+02010,ABC transporters - Homo sapiens (human),0,40,1.0,1.0
+03008,Ribosome biogenesis in eukaryotes - Homo sapiens (human),0,65,1.0,1.0
+03010,Ribosome - Homo sapiens (human),0,162,1.0,1.0
+03013,Nucleocytoplasmic transport - Homo sapiens (human),0,100,1.0,1.0
+03015,mRNA surveillance pathway - Homo sapiens (human),0,87,1.0,1.0
+03018,RNA degradation - Homo sapiens (human),0,67,1.0,1.0
+03020,RNA polymerase - Homo sapiens (human),0,31,1.0,1.0
+03022,Basal transcription factors - Homo sapiens (human),0,41,1.0,1.0
+03030,DNA replication - Homo sapiens (human),0,33,1.0,1.0
+03040,Spliceosome - Homo sapiens (human),0,136,1.0,1.0
+03050,Proteasome - Homo sapiens (human),0,44,1.0,1.0
+03060,Protein export - Homo sapiens (human),0,28,1.0,1.0
+03082,ATP-dependent chromatin remodeling - Homo sapiens (human),0,86,1.0,1.0
+03083,Polycomb repressive complex - Homo sapiens (human),0,76,1.0,1.0
+03250,Viral life cycle - HIV-1 - Homo sapiens (human),0,62,1.0,1.0
+03260,Virion - Human immunodeficiency virus - Homo sapiens (human),0,5,1.0,1.0
+03264,Virion - Flavivirus and Alphavirus - Homo sapiens (human),0,5,1.0,1.0
+03265,"Virion - Ebolavirus, Lyssavirus and Morbillivirus - Homo sapiens (human)",0,11,1.0,1.0
+03266,Virion - Herpesvirus - Homo sapiens (human),0,7,1.0,1.0
+03272,Virion - Hepatitis viruses - Homo sapiens (human),0,42,1.0,1.0
+03273,Virion - Lassa virus and SFTS virus - Homo sapiens (human),0,16,1.0,1.0
+03320,PPAR signaling pathway - Homo sapiens (human),0,66,1.0,1.0
+03410,Base excision repair - Homo sapiens (human),0,42,1.0,1.0
+03420,Nucleotide excision repair - Homo sapiens (human),0,60,1.0,1.0
+03430,Mismatch repair - Homo sapiens (human),0,22,1.0,1.0
+03440,Homologous recombination - Homo sapiens (human),0,89,1.0,1.0
+03450,Non-homologous end-joining - Homo sapiens (human),0,11,1.0,1.0
+03460,Fanconi anemia pathway - Homo sapiens (human),0,45,1.0,1.0
+04012,ErbB signaling pathway - Homo sapiens (human),0,81,1.0,1.0
+04024,cAMP signaling pathway - Homo sapiens (human),0,191,1.0,1.0
+04068,FoxO signaling pathway - Homo sapiens (human),0,122,1.0,1.0
+04082,Neuroactive ligand signaling - Homo sapiens (human),0,153,1.0,1.0
+04110,Cell cycle - Homo sapiens (human),0,152,1.0,1.0
+04115,p53 signaling pathway - Homo sapiens (human),0,70,1.0,1.0
+04120,Ubiquitin mediated proteolysis - Homo sapiens (human),0,131,1.0,1.0
+04122,Sulfur relay system - Homo sapiens (human),0,8,1.0,1.0
+04130,SNARE interactions in vesicular transport - Homo sapiens (human),0,32,1.0,1.0
+04136,Autophagy - other - Homo sapiens (human),0,29,1.0,1.0
+04137,Mitophagy - animal - Homo sapiens (human),0,94,1.0,1.0
+04142,Lysosome biogenesis - Homo sapiens (human),0,235,1.0,1.0
+04148,Efferocytosis - Homo sapiens (human),0,148,1.0,1.0
+04150,mTOR signaling pathway - Homo sapiens (human),0,143,1.0,1.0
+04152,AMPK signaling pathway - Homo sapiens (human),0,113,1.0,1.0
+04210,Apoptosis - Homo sapiens (human),0,128,1.0,1.0
+04211,Longevity regulating pathway - Homo sapiens (human),0,83,1.0,1.0
+04213,Longevity regulating pathway - multiple species - Homo sapiens (human),0,59,1.0,1.0
+04215,Apoptosis - multiple species - Homo sapiens (human),0,30,1.0,1.0
+04216,Ferroptosis - Homo sapiens (human),0,39,1.0,1.0
+04218,Cellular senescence - Homo sapiens (human),0,153,1.0,1.0
+04260,Cardiac muscle contraction - Homo sapiens (human),0,70,1.0,1.0
+04261,Adrenergic signaling in cardiomyocytes - Homo sapiens (human),0,135,1.0,1.0
+04310,Wnt signaling pathway - Homo sapiens (human),0,164,1.0,1.0
+04340,Hedgehog signaling pathway - Homo sapiens (human),0,52,1.0,1.0
+04350,TGF-beta signaling pathway - Homo sapiens (human),0,104,1.0,1.0
+04360,Axon guidance - Homo sapiens (human),0,175,1.0,1.0
+04380,Osteoclast differentiation - Homo sapiens (human),0,132,1.0,1.0
+04382,Cornified envelope formation - Homo sapiens (human),0,142,1.0,1.0
+04390,Hippo signaling pathway - Homo sapiens (human),0,139,1.0,1.0
+04392,Hippo signaling pathway - multiple species - Homo sapiens (human),0,27,1.0,1.0
+04512,ECM-receptor interaction - Homo sapiens (human),0,84,1.0,1.0
+04514,Cell adhesion molecule (CAM) interaction - Homo sapiens (human),0,139,1.0,1.0
+04520,Adherens junction - Homo sapiens (human),0,80,1.0,1.0
+04540,Gap junction - Homo sapiens (human),0,79,1.0,1.0
+04550,Signaling pathways regulating pluripotency of stem cells - Homo sapiens (human),0,126,1.0,1.0
+04610,Complement and coagulation cascades - Homo sapiens (human),0,77,1.0,1.0
+04611,Platelet activation - Homo sapiens (human),0,118,1.0,1.0
+04614,Renin-angiotensin system - Homo sapiens (human),0,22,1.0,1.0
+04622,RIG-I-like receptor signaling pathway - Homo sapiens (human),0,64,1.0,1.0
+04623,Cytosolic DNA-sensing pathway - Homo sapiens (human),0,73,1.0,1.0
+04625,C-type lectin receptor signaling pathway - Homo sapiens (human),0,103,1.0,1.0
+04630,JAK-STAT signaling pathway - Homo sapiens (human),0,146,1.0,1.0
+04640,Hematopoietic cell lineage - Homo sapiens (human),0,88,1.0,1.0
+04650,Natural killer cell mediated cytotoxicity - Homo sapiens (human),0,118,1.0,1.0
+04662,B cell receptor signaling pathway - Homo sapiens (human),0,81,1.0,1.0
+04664,Fc epsilon RI signaling pathway - Homo sapiens (human),0,64,1.0,1.0
+04668,TNF signaling pathway - Homo sapiens (human),0,116,1.0,1.0
+04670,Leukocyte transendothelial migration - Homo sapiens (human),0,101,1.0,1.0
+04672,Intestinal immune network for IgA production - Homo sapiens (human),0,41,1.0,1.0
+04710,Circadian rhythm - Homo sapiens (human),0,29,1.0,1.0
+04713,Circadian entrainment - Homo sapiens (human),0,89,1.0,1.0
+04720,Long-term potentiation - Homo sapiens (human),0,64,1.0,1.0
+04721,Synaptic vesicle cycle - Homo sapiens (human),0,68,1.0,1.0
+04722,Neurotrophin signaling pathway - Homo sapiens (human),0,116,1.0,1.0
+04724,Glutamatergic synapse - Homo sapiens (human),0,99,1.0,1.0
+04725,Cholinergic synapse - Homo sapiens (human),0,102,1.0,1.0
+04727,GABAergic synapse - Homo sapiens (human),0,74,1.0,1.0
+04730,Long-term depression - Homo sapiens (human),0,52,1.0,1.0
+04740,Olfactory transduction - Homo sapiens (human),0,366,1.0,1.0
+04742,Taste transduction - Homo sapiens (human),0,68,1.0,1.0
+04744,Phototransduction - Homo sapiens (human),0,20,1.0,1.0
+04810,Regulation of actin cytoskeleton - Homo sapiens (human),0,210,1.0,1.0
+04814,Motor proteins - Homo sapiens (human),0,164,1.0,1.0
+04820,Cytoskeleton in muscle cells - Homo sapiens (human),0,214,1.0,1.0
+04910,Insulin signaling pathway - Homo sapiens (human),0,128,1.0,1.0
+04911,Insulin secretion - Homo sapiens (human),0,70,1.0,1.0
+04912,GnRH signaling pathway - Homo sapiens (human),0,86,1.0,1.0
+04913,Ovarian steroidogenesis - Homo sapiens (human),0,42,1.0,1.0
+04916,Melanogenesis - Homo sapiens (human),0,90,1.0,1.0
+04917,Prolactin signaling pathway - Homo sapiens (human),0,62,1.0,1.0
+04918,Thyroid hormone synthesis - Homo sapiens (human),0,66,1.0,1.0
+04921,Oxytocin signaling pathway - Homo sapiens (human),0,133,1.0,1.0
+04922,Glucagon signaling pathway - Homo sapiens (human),0,93,1.0,1.0
+04923,Regulation of lipolysis in adipocytes - Homo sapiens (human),0,51,1.0,1.0
+04924,Renin secretion - Homo sapiens (human),0,60,1.0,1.0
+04926,Relaxin signaling pathway - Homo sapiens (human),0,121,1.0,1.0
+04927,Cortisol synthesis and secretion - Homo sapiens (human),0,54,1.0,1.0
+04929,GnRH secretion - Homo sapiens (human),0,56,1.0,1.0
+04932,Non-alcoholic fatty liver disease - Homo sapiens (human),0,143,1.0,1.0
+04934,Cushing syndrome - Homo sapiens (human),0,135,1.0,1.0
+04935,"Growth hormone synthesis, secretion and action - Homo sapiens (human)",0,105,1.0,1.0
+04940,Type I diabetes mellitus - Homo sapiens (human),0,38,1.0,1.0
+04950,Maturity onset diabetes of the young - Homo sapiens (human),0,19,1.0,1.0
+04960,Aldosterone-regulated sodium reabsorption - Homo sapiens (human),0,31,1.0,1.0
+04962,Vasopressin-regulated water reabsorption - Homo sapiens (human),0,41,1.0,1.0
+04966,Collecting duct acid secretion - Homo sapiens (human),0,25,1.0,1.0
+04970,Salivary secretion - Homo sapiens (human),0,75,1.0,1.0
+04971,Gastric acid secretion - Homo sapiens (human),0,67,1.0,1.0
+04973,Carbohydrate digestion and absorption - Homo sapiens (human),0,32,1.0,1.0
+04974,Protein digestion and absorption - Homo sapiens (human),0,90,1.0,1.0
+04976,Bile secretion - Homo sapiens (human),0,70,1.0,1.0
+04977,Vitamin digestion and absorption - Homo sapiens (human),0,23,1.0,1.0
+04979,Cholesterol metabolism - Homo sapiens (human),0,44,1.0,1.0
+04980,Cobalamin transport and metabolism - Homo sapiens (human),0,16,1.0,1.0
+04981,Folate transport and metabolism - Homo sapiens (human),0,26,1.0,1.0
+05014,Amyotrophic lateral sclerosis - Homo sapiens (human),0,309,1.0,1.0
+05016,Huntington disease - Homo sapiens (human),0,254,1.0,1.0
+05017,Spinocerebellar ataxia - Homo sapiens (human),0,126,1.0,1.0
+05032,Morphine addiction - Homo sapiens (human),0,77,1.0,1.0
+05033,Nicotine addiction - Homo sapiens (human),0,25,1.0,1.0
+05100,Bacterial invasion of epithelial cells - Homo sapiens (human),0,66,1.0,1.0
+05110,Vibrio cholerae infection - Homo sapiens (human),0,48,1.0,1.0
+05150,Staphylococcus aureus infection - Homo sapiens (human),0,63,1.0,1.0
+05160,Hepatitis C - Homo sapiens (human),0,143,1.0,1.0
+05163,Human cytomegalovirus infection - Homo sapiens (human),0,213,1.0,1.0
+05166,Human T-cell leukemia virus 1 infection - Homo sapiens (human),0,214,1.0,1.0
+05167,Kaposi sarcoma-associated herpesvirus infection - Homo sapiens (human),0,184,1.0,1.0
+05202,Transcriptional misregulation in cancer - Homo sapiens (human),0,158,1.0,1.0
+05203,Viral carcinogenesis - Homo sapiens (human),0,161,1.0,1.0
+05204,Chemical carcinogenesis - DNA adducts - Homo sapiens (human),0,51,1.0,1.0
+05208,Chemical carcinogenesis - reactive oxygen species - Homo sapiens (human),0,186,1.0,1.0
+05210,Colorectal cancer - Homo sapiens (human),0,86,1.0,1.0
+05211,Renal cell carcinoma - Homo sapiens (human),0,65,1.0,1.0
+05212,Pancreatic cancer - Homo sapiens (human),0,75,1.0,1.0
+05213,Endometrial cancer - Homo sapiens (human),0,56,1.0,1.0
+05214,Glioma - Homo sapiens (human),0,74,1.0,1.0
+05216,Thyroid cancer - Homo sapiens (human),0,37,1.0,1.0
+05217,Basal cell carcinoma - Homo sapiens (human),0,58,1.0,1.0
+05218,Melanoma - Homo sapiens (human),0,65,1.0,1.0
+05219,Bladder cancer - Homo sapiens (human),0,40,1.0,1.0
+05220,Chronic myeloid leukemia - Homo sapiens (human),0,76,1.0,1.0
+05221,Acute myeloid leukemia - Homo sapiens (human),0,67,1.0,1.0
+05222,Small cell lung cancer - Homo sapiens (human),0,90,1.0,1.0
+05223,Non-small cell lung cancer - Homo sapiens (human),0,70,1.0,1.0
+05225,Hepatocellular carcinoma - Homo sapiens (human),0,157,1.0,1.0
+05226,Gastric cancer - Homo sapiens (human),0,134,1.0,1.0
+05231,Choline metabolism in cancer - Homo sapiens (human),0,90,1.0,1.0
+05310,Asthma - Homo sapiens (human),0,23,1.0,1.0
+05320,Autoimmune thyroid disease - Homo sapiens (human),0,43,1.0,1.0
+05322,Systemic lupus erythematosus - Homo sapiens (human),0,48,1.0,1.0
+05330,Allograft rejection - Homo sapiens (human),0,33,1.0,1.0
+05332,Graft-versus-host disease - Homo sapiens (human),0,35,1.0,1.0
+05340,Primary immunodeficiency - Homo sapiens (human),0,30,1.0,1.0
+05410,Hypertrophic cardiomyopathy - Homo sapiens (human),0,87,1.0,1.0
+05412,Arrhythmogenic right ventricular cardiomyopathy - Homo sapiens (human),0,74,1.0,1.0
+05414,Dilated cardiomyopathy - Homo sapiens (human),0,93,1.0,1.0
+05415,Diabetic cardiomyopathy - Homo sapiens (human),0,168,1.0,1.0
+05416,Viral myocarditis - Homo sapiens (human),0,62,1.0,1.0
