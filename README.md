@@ -37,7 +37,7 @@ python3 python/01_kegg_enrichment.py  # -> KEGG_targets93_bgDEG.csv, KEGG_bridge
 python3 python/02_pseudobulk.py        # per-sample pseudobulk, 999 target genes only (speed)
 python3 python/03_validate_direction.py  # direction concordance; Spearman rho
 python3 python/10_recompute_rho.py     # full-transcriptome library-size rho (sample level)
-python3 python/11_patient_level_rho.py # patient-level rho (n = 23 patients)
+python3 python/11_patient_delta_rho.py   # within-patient paired deltas (n=8) + mixed model
 Rscript R/05_fig3_snRNA.R              # -> Fig3_snRNA_validation.png
 
 # 4. Cell-type localisation (22,425-nucleus subsample; full series exceeded available memory)
